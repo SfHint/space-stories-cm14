@@ -262,11 +262,11 @@ stories-chatsan-replacement-87 = захват
 stories-chatsan-word-88 = капы
 stories-chatsan-replacement-88 = захваты
 
-stories-chatsan-word-89 = фоб
-stories-chatsan-replacement-89 = поб
+stories-chatsan-word-89 = капнуть
+stories-chatsan-replacement-89 = захватить
 
-stories-chatsan-word-90 = fob
-stories-chatsan-replacement-90 = поб
+stories-chatsan-word-90 = капнули
+stories-chatsan-replacement-90 = захватили
 
 stories-chatsan-word-91 = лз1
 stories-chatsan-replacement-91 = зп1
